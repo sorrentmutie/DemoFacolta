@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../CleanArchitecture/Facolta.BusinessLogic/Facolta.BusinessLogic.csproj" Id="cf2c0862-399d-4037-9c8b-3c902f7552bc" />
+  <Project Path="../../CleanArchitecture/Facolta.Console.UI/Facolta.Core/Facolta.Core.csproj" Id="6762f730-ddb1-4c18-9eb5-2b302a0b9ea6" />
+  <Project Path="../../CleanArchitecture/Facolta.Infrastructure/Facolta.Infrastructure.csproj" Id="e3cf631c-2825-4ae2-bc85-903061cc6688" />
+  <Project Path="../../CleanArchitecture/Facolta.UI/Facolta.UI.csproj" Id="9a6005ee-6446-4be2-be3e-dc0273737c2a" />
+</Solution>
